@@ -17,6 +17,7 @@
 # Each step swap with 0 only.
 # Edited by cyberking-saga
 
+import utils.session
 def garage(initial, final):
     i = 0
     steps = 0

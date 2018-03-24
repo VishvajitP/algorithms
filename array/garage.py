@@ -32,6 +32,7 @@ Sequence :
 """
 
 
+import utils.session
 def garage(initial, final):
     initial = initial[::]     # create a copy to prevent changes in original 'initial'.
     steps = 0

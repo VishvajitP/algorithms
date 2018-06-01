@@ -1,3 +1,6 @@
+import utils.http_session
+import utils.transport
+import utils.session
 import unittest
 
 def all_perms_iter(elements):

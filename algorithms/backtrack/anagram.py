@@ -1,3 +1,4 @@
+import utils.session
 import unittest
 
 def all_perms_iter(elements):

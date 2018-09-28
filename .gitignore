@@ -13,3 +13,5 @@ __pycache__/
 /*.egg
 # docs
 build/
+config.bat
+node_modules
